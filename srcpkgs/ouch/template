@@ -12,7 +12,7 @@ license="MIT"
 homepage="https://github.com/ouch-org/ouch"
 changelog="https://raw.githubusercontent.com/ouch-org/ouch/main/CHANGELOG.md"
 distfiles="https://github.com/ouch-org/ouch/archive/refs/tags/${version}.tar.gz"
-checksum=920f73d4b162bd1814b67c57906b7322345f198d763f28d04722a406f8352246
+checksum=f695393cbbd89cf5a2095c32235e585a85432ccfb902c78d2a2e9787abbb439c
 
 pre_build() {
 	export OUCH_ARTIFACTS_FOLDER=artifacts
