@@ -1,6 +1,6 @@
 # Template file for 'ouch'
 pkgname=ouch
-version=0.8.1
+version=0.8.3
 revision=2
 build_style=cargo
 hostmakedepends="pkg-config clang"
